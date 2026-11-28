@@ -14,7 +14,7 @@
 int main() {
 #ifdef _WIN32
     SetConsoleOutputCP(CP_UTF8);
-    std::setlocale(LC_ALL, "ru_RU.UTF-8");
+    SetConsoleCP(CP_UTF8);
 #else
     std::setlocale(LC_ALL, "");
 #endif
