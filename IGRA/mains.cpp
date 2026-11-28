@@ -48,7 +48,7 @@ int main() {
     if (readInt() == 1) {
         while (true) {
             initBoard(playerBoard);
-            setupFleetRundom(playerBoard, gen);
+            setupFleetRandom(playerBoard, gen);
             if (useMines) {
                 setupMinesRandom(playerBoard, gen, MINE_COUNT);
             }
@@ -68,7 +68,7 @@ int main() {
         }
     }
     
-    setupFleetRundom(enemyBoard, gen);
+    setupFleetRandom(enemyBoard, gen);
     
     if (useMines) {
         setupMinesRandom(enemyBoard, gen, MINE_COUNT);
